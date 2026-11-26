@@ -1,1 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sawyer Hazard is an Electrical Engineering student focused on embedded systems, signal processing, robotics, and data science.">
+  <title>Sawyer Hazard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="compact-view">
+  <header class="nav-wrap">
+    <nav class="container" aria-label="Main navigation">
+      <a class="logo" href="#top">Sawyer Hazard<span>.</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#connect">Connect</a></li>
+        <li><button class="theme-button" type="button" aria-label="Switch to dark theme">Dark</button></li>
+      </ul>
+    </nav>
+  </header>
 
+  <button class="view-toggle" type="button" aria-controls="compact-view" aria-pressed="true">Full portfolio</button>
+
+  <main id="top">
+    <section class="hero" id="home">
+      <canvas class="signal-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Data science · embedded systems · signal processing</div>
+          <h1>Sawyer Hazard.<br><em>Electrical Engineering Student.</em></h1>
+          <p class="hero-copy">UDM, BEE ’28. Experienced in data science, embedded & control systems, interested in audio/video, consumer electronics and neural networks.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#projects">Projects</a>
+            <a class="secondary-button" href="#connect">Contact</a>
+            <a class="secondary-button" href="files/Sawyer Hazard.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+          </div>
+        </div>
+        <div class="portrait">
+          <img class="portrait-image" src="images/SawyerHazard.jpg" alt="Portrait of Sawyer Hazard">
+          <div class="portrait-card">
+            <strong>University of Detroit Mercy</strong>
+            <span>Bachelor of Electrical Engineering '28</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>About</h2>
+          <p>Electrical engineering, hands-on projects, and experience.</p>
+        </div>
+        <div class="about-content">
+          <article class="about-block">
+            <h3>Education</h3>
+            <h4>University of Detroit Mercy <span>· Detroit, MI</span></h4>
+            <p>B.E.E., expected May 2028 · GPA 3.91</p>
+            <p><strong>Selected coursework:</strong> Microcontrollers, Signals &amp; Systems, Electronic Systems, Digital Logic, Circuits II, and C++.</p>
+          </article>
+          <article class="about-block">
+            <h3>Skills</h3>
+            <div class="skill-groups">
+              <p><strong>Programming &amp; HDL</strong><br>Embedded C, C++, Python, SystemVerilog, Ladder Logic, SQL</p>
+              <p><strong>Electrical &amp; embedded systems</strong><br>Analog and digital electronics, microcontrollers, signal processing, PLCs</p>
+              <p><strong>Engineering software</strong><br>MATLAB, Excel, KiCad, SolidWorks, FANUC ROBOGUIDE, Studio 5000</p>
+              <p><strong>Instrumentation &amp; other</strong><br>Oscilloscope, DMM, machine learning</p>
+            </div>
+          </article>
+          <article class="about-block">
+            <h3>Leadership &amp; honors</h3>
+            <ul class="plain-list">
+              <li><strong>Treasurer</strong>, SHPE UDM <span>· May 2025 – Present</span></li>
+              <li><strong>Engineering Ambassador &amp; Mentor</strong>, University of Detroit Mercy <span>· Oct 2024 – Present</span></li>
+              <li>Member, IEEE Eta Kappa Nu and Tau Beta Pi</li>
+              <li>Dean’s List: Fall 2024, Fall 2025, Winter 2025, Winter 2026</li>
+            </ul>
+          </article>
+          <article class="about-block outside-block">
+            <h3>Outside the lab</h3>
+            <p>Music, running & lifting, Minecraft & Rocket League. My playlists may include Steely Dan or Brent Faiyaz. Member of the UDM pep band.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Experience</h2>
+          <p>Industrial robotics and manufacturing analytics.</p>
+        </div>
+        <div class="experience-list">
+          <article class="experience-item">
+            <div class="experience-role">
+              <span class="experience-date">May 2026 – Aug 2026</span>
+              <h3>Application Engineering Intern</h3>
+              <p class="experience-company">FANUC America Corporation <span>· Rochester Hills, MI</span></p>
+            </div>
+            <ul class="experience-details">
+              <li>Designed, built, and programmed robotic demonstrations for IMTS 2026, including AI Engine Inspection, ROBOGUIDE Virtual Reality, and CRX-30 inverted racking; integrated robot simulation, electrical circuitry, pneumatics, and vision programming. All demonstrations ran successfully throughout the six-day event and passed executive review.</li>
+              <li>Tested R-50iA controller and iRPickPro conveyor integration with a third-party encoder, as well as CRX force sensing and contouring; produced electrical drawings for mag EOTs and technical documentation for official use.</li>
+              <li>Created five technical tutorials on reducer life estimation, ROBOGUIDE virtual reality, and INC moves.</li>
+            </ul>
+          </article>
+          <article class="experience-item">
+            <div class="experience-role">
+              <span class="experience-date">May 2025 – Aug 2025</span>
+              <h3>Project Engineering Intern</h3>
+              <p class="experience-company">AJM Packaging Corporation <span>· Detroit, MI</span></p>
+            </div>
+            <ul class="experience-details">
+              <li>Developed Django backend APIs and web interfaces for a manufacturing analytics platform covering 176 machines; built pandas-based data-cleaning pipelines and applied individual Isolation Forest models and statistical methods to identify underperforming equipment nationwide.</li>
+              <li>Extracted PLC firmware, voltage-level, and HMI trigger data using Pycomm3 into Excel, reducing PLC code deployment time by approximately 50% and supporting standardized machine-operator procedures.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Projects</h2>
+          <p>Data, embedded, digital logic, sensors, and robotics.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <img class="project-image" src="images/tiva-c-photobooth.jpg" alt="Tiva C microcontroller photobooth project" loading="lazy">
+            <span class="project-number">01</span>
+            <h3>Tiva C Microcontroller Photobooth</h3>
+            <p class="project-date">In progress</p>
+            <p>TM4C123 photobooth with thermal printer and serial camera interface.</p>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tiva">Explore project</button>
+          </article>
+          <article class="project-card">
+            <img class="project-image" src="images/TapeMeasure.jpg" alt="Digital tape measure with LiDAR sensor and stepper motor" loading="lazy">
+            <span class="project-number">02</span>
+            <h3>Digital Tape Measure</h3>
+            <p class="project-date">April 2026</p>
+            <p>SystemVerilog tape measure using Garmin LiDAR, Cmod A7 FPGA, H-bridge, and stepper motor.</p>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tape-measure">Explore project</button>
+          </article>
+          <article class="project-card">
+            <img class="project-image" src="images/PaulikRobot.jpg" alt="Autonomous robot project" loading="lazy">
+            <span class="project-number">03</span>
+            <h3>Autonomous Robots</h3>
+            <p class="project-date">December 2024 &amp; November 2025</p>
+            <p>Two autonomous robots for object tracking and obstacle avoidance.</p>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-robots">Explore project</button>
+          </article>
+          <article class="project-card">
+            <img class="project-image" src="images/Webpage.jpg" alt="Manufacturing machine analysis webpage" loading="lazy">
+            <span class="project-number">04</span>
+            <h3>Machine Analysis Webpage</h3>
+            <p class="project-date">May–Aug 2025</p>
+            <p>Django analytics platform for performance data across 176 machines.</p>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-machine-analysis">Explore project</button>
+          </article>
+          <article class="project-card">
+            <img class="project-image" src="images/SawyerInverted.jpg" alt="FANUC CRX-30 inverted racking cell" loading="lazy">
+            <span class="project-number">05</span>
+            <h3>CRX-30 Inverted Racking Cell</h3>
+            <p class="project-date">IMTS 2026</p>
+            <p>Robotics demonstration built for inverted racking.</p>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-crx30">Explore project</button>
+          </article>
+          <article class="project-card">
+            <img class="project-image" src="images/SawyerInspection.jpg" alt="AI Engine Inspection robotic demonstration" loading="lazy">
+            <span class="project-number">06</span>
+            <h3>AI Engine Inspection Cell</h3>
+            <p class="project-date">IMTS 2026</p>
+            <p>Robotic inspection demonstration integrating vision programming.</p>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-ai-inspection">Explore project</button>
+          </article>
+          <article class="project-card">
+            <img class="project-image" src="images/roboguide-vr.jpg" alt="FANUC ROBOGUIDE virtual reality demonstration" loading="lazy">
+            <span class="project-number">07</span>
+            <h3>ROBOGUIDE VR Cell</h3>
+            <p class="project-date">IMTS 2026</p>
+            <p>Virtual reality robot simulation demonstration.</p>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-roboguide-vr">Explore project</button>
+          </article>
+          <article class="project-card">
+            <img class="project-image" src="images/guitar-tuner.jpg" alt="Guitar tuner circuit and LED indicators" loading="lazy">
+            <span class="project-number">08</span>
+            <h3>Guitar Tuner</h3>
+            <p>Band-pass filters and op-amps analyze string vibration; LEDs indicate in-tune, sharp, or flat.</p>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-guitar-tuner">Explore project</button>
+          </article>
+        </div>
+
+        <dialog class="project-dialog" id="project-tiva" aria-labelledby="project-tiva-title">
+          <div class="project-dialog-content">
+            <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+            <p class="project-date">In progress · Embedded C</p>
+            <h2 id="project-tiva-title">Tiva C Photobooth</h2>
+            <p class="dialog-summary">A TM4C123 photobooth combining a thermal printer, serial camera communication, GPIO, and interrupts.</p>
+            <div class="project-dialog-grid">
+              <div class="project-gallery">
+                <figure>
+                  <img src="images/projects/tiva-c-photobooth-01.jpg" alt="Tiva C photobooth prototype">
+                  <figcaption>Photobooth prototype</figcaption>
+                </figure>
+                <figure>
+                  <img src="images/projects/tiva-c-photobooth-02.jpg" alt="Additional Tiva C photobooth project photo">
+                  <figcaption>Additional project image</figcaption>
+                </figure>
+                <figure>
+                  <video controls preload="metadata" aria-label="Tiva C photobooth demonstration">
+                    <source src="videos/projects/tiva-c-photobooth-demo.mp4" type="video/mp4">
+                    Your browser does not support embedded video.
+                  </video>
+                  <figcaption>Project demo</figcaption>
+                </figure>
+              </div>
+              <aside class="project-findings">
+                <h3>Findings &amp; notes</h3>
+                <ul>
+                  <li>In progress.</li>
+                  <li>Integration focus: serial camera communication and thermal printing.</li>
+                  <li>Add test results and lessons learned as the build develops.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="project-dialog" id="project-tape-measure" aria-labelledby="project-tape-title">
+          <div class="project-dialog-content">
+            <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+            <p class="project-date">April 2026 · SystemVerilog</p>
+            <h2 id="project-tape-title">Digital Tape Measure</h2>
+            <p class="dialog-summary">A Garmin LiDAR sensor and Cmod A7 FPGA drive a stepper-motor gauge through an H-bridge.</p>
+            <div class="project-dialog-grid">
+              <div class="project-gallery">
+                <figure>
+                  <img src="images/projects/digital-tape-measure-01.jpg" alt="Digital tape measure prototype">
+                  <figcaption>Prototype</figcaption>
+                </figure>
+                <figure>
+                  <img src="images/projects/digital-tape-measure-02.jpg" alt="Additional digital tape measure project photo">
+                  <figcaption>Additional project image</figcaption>
+                </figure>
+                <figure>
+                  <video controls preload="metadata" aria-label="Digital tape measure demonstration">
+                    <source src="files/TapeMeasure.MOV" type="video/mp4">
+                    Your browser does not support embedded video.
+                  </video>
+                  <figcaption>Distance-to-motion demo</figcaption>
+                </figure>
+              </div>
+              <aside class="project-findings">
+                <h3>Findings &amp; notes</h3>
+                <ul>
+                  <li>LiDAR distance is mapped to stepper movement.</li>
+                  <li>PWM measurement, phase sequencing, and debounce logic are modular.</li>
+                  <li>Add measurements and test observations here.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="project-dialog" id="project-robots" aria-labelledby="project-robots-title">
+          <div class="project-dialog-content">
+            <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+            <p class="project-date">December 2024 &amp; November 2025 · Robotics</p>
+            <h2 id="project-robots-title">Autonomous Robots</h2>
+            <p class="dialog-summary">Two student robots built for object tracking and obstacle avoidance.</p>
+            <div class="project-dialog-grid">
+              <div class="project-gallery">
+                <figure>
+                  <img src="images/PaulikRobot.jpg" alt="Autonomous robot project">
+                  <figcaption>Robot build</figcaption>
+                </figure>
+                <figure>
+                  <img src="images/projects/autonomous-robots-02.jpg" alt="Additional autonomous robot project photo">
+                  <figcaption>Additional project image</figcaption>
+                </figure>
+                <figure>
+                  <video controls preload="metadata" aria-label="Autonomous robot demonstration">
+                    <source src="files/Robot.mp4" type="video/mp4">
+                    Your browser does not support embedded video.
+                  </video>
+                  <figcaption>Robot demo</figcaption>
+                </figure>
+              </div>
+              <aside class="project-findings">
+                <h3>Findings &amp; notes</h3>
+                <ul>
+                  <li>Subsumption architecture layers object tracking and obstacle avoidance.</li>
+                  <li>PixyCam, IR distance and color sensors, and analog op-amp circuits provide inputs.</li>
+                  <li>Add test results or behavior comparisons here.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="project-dialog" id="project-machine-analysis" aria-labelledby="project-machine-analysis-title">
+          <div class="project-dialog-content">
+            <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+            <p class="project-date">May–Aug 2025 · Django · Python</p>
+            <h2 id="project-machine-analysis-title">Machine Analysis Webpage</h2>
+            <p class="dialog-summary">Manufacturing analytics platform built to identify underperforming equipment across 176 machines.</p>
+            <div class="project-dialog-grid">
+              <div class="project-gallery">
+                <figure>
+                  <img src="images/SHAP.jpg" alt="Machine analysis dashboard">
+                  <figcaption>Analytics dashboard</figcaption>
+                </figure>
+                <figure>
+                  <img src="images/Anomaly.jpg" alt="Additional machine analysis project image">
+                  <figcaption>Additional project image</figcaption>
+                </figure>
+                <figure>
+                  <video controls preload="metadata" aria-label="Machine analysis webpage walkthrough">
+                    <source src="files/AJMWebpage.mp4" type="video/mp4">
+                    Your browser does not support embedded video.
+                  </video>
+                  <figcaption>Webpage walkthrough</figcaption>
+                </figure>
+              </div>
+              <aside class="project-findings">
+                <h3>Findings &amp; notes</h3>
+                <ul>
+                  <li>Analyzed performance data for 176 machines.</li>
+                  <li>Used pandas cleaning pipelines, individual Isolation Forest models, and statistical methods.</li>
+                  <li>Add a dashboard screenshot and example findings.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="project-dialog" id="project-crx30" aria-labelledby="project-crx30-title">
+          <div class="project-dialog-content">
+            <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+            <p class="project-date">IMTS 2026 · FANUC America</p>
+            <h2 id="project-crx30-title">CRX-30 Inverted Racking Cell</h2>
+            <p class="dialog-summary">A robotic demonstration designed, built, and programmed to show CRX-30 inverted racking.</p>
+            <div class="project-dialog-grid">
+              <div class="project-gallery">
+                <figure>
+                  <img src="images/BuildingMag.jpg" alt="CRX-30 inverted racking cell">
+                  <figcaption>Cell setup</figcaption>
+                </figure>
+                <figure>
+                  <img src="images/projects/crx30-inverted-racking-02.jpg" alt="Additional CRX-30 inverted racking cell photo">
+                  <figcaption>Additional project image</figcaption>
+                </figure>
+                <figure>
+                  <video controls preload="metadata" aria-label="CRX-30 inverted racking demonstration">
+                    <source src="files/InvertedIMTS.mp4" type="video/mp4">
+                    Your browser does not support embedded video.
+                  </video>
+                  <figcaption>Cell demonstration</figcaption>
+                </figure>
+              </div>
+              <aside class="project-findings">
+                <h3>Findings &amp; notes</h3>
+                <ul>
+                  <li>Part of the IMTS 2026 robotics demonstrations.</li>
+                  <li>Demonstrations ran throughout the six-day event and passed executive review.</li>
+                  <li>Add cell photos, cycle details, and observations.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="project-dialog" id="project-ai-inspection" aria-labelledby="project-ai-inspection-title">
+          <div class="project-dialog-content">
+            <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+            <p class="project-date">IMTS 2026 · FANUC America</p>
+            <h2 id="project-ai-inspection-title">AI Engine Inspection Cell</h2>
+            <p class="dialog-summary">A robotic inspection demonstration combining robot simulation, electrical systems, and vision programming.</p>
+            <div class="project-dialog-grid">
+              <div class="project-gallery">
+                <figure>
+                  <img src="images/projects/ai-engine-inspection-cell.jpg" alt="AI Engine Inspection cell">
+                  <figcaption>Inspection cell</figcaption>
+                </figure>
+                <figure>
+                  <img src="images/projects/ai-engine-inspection-02.jpg" alt="Additional AI Engine Inspection project photo">
+                  <figcaption>Additional project image</figcaption>
+                </figure>
+                <figure>
+                  <video controls preload="metadata" aria-label="AI Engine Inspection demonstration">
+                    <source src="files/AIInspection.MOV" type="video/mp4">
+                    Your browser does not support embedded video.
+                  </video>
+                  <figcaption>Inspection demo</figcaption>
+                </figure>
+              </div>
+              <aside class="project-findings">
+                <h3>Findings &amp; notes</h3>
+                <ul>
+                  <li>Built for the IMTS 2026 six-day event.</li>
+                  <li>Integrated vision programming with the robot demonstration.</li>
+                  <li>Add inspection examples and test observations.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="project-dialog" id="project-roboguide-vr" aria-labelledby="project-roboguide-vr-title">
+          <div class="project-dialog-content">
+            <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+            <p class="project-date">IMTS 2026 · FANUC ROBOGUIDE</p>
+            <h2 id="project-roboguide-vr-title">ROBOGUIDE Virtual Reality Cell</h2>
+            <p class="dialog-summary">A virtual reality experience built around robot simulation in FANUC ROBOGUIDE.</p>
+            <div class="project-dialog-grid">
+              <div class="project-gallery">
+                <figure>
+                  <img src="images/projects/roboguide-vr-cell.jpg" alt="ROBOGUIDE virtual reality setup">
+                  <figcaption>VR setup</figcaption>
+                </figure>
+                <figure>
+                  <img src="images/projects/roboguide-vr-02.jpg" alt="Additional ROBOGUIDE VR project photo">
+                  <figcaption>Additional project image</figcaption>
+                </figure>
+                <figure>
+                  <video controls preload="metadata" aria-label="ROBOGUIDE virtual reality demonstration">
+                    <source src="videos/projects/roboguide-vr-demo.mp4" type="video/mp4">
+                    Your browser does not support embedded video.
+                  </video>
+                  <figcaption>VR demo</figcaption>
+                </figure>
+              </div>
+              <aside class="project-findings">
+                <h3>Findings &amp; notes</h3>
+                <ul>
+                  <li>Designed and programmed as an IMTS 2026 demonstration.</li>
+                  <li>Demonstrations ran throughout the six-day event and passed executive review.</li>
+                  <li>Add a simulation screenshot and visitor/demo notes.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="project-dialog" id="project-guitar-tuner" aria-labelledby="project-guitar-tuner-title">
+          <div class="project-dialog-content">
+            <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+            <h2 id="project-guitar-tuner-title">Guitar Tuner</h2>
+            <p class="dialog-summary">A circuit that processes string-vibration voltage through Sallen–Key band-pass filters and op-amps, then uses LEDs to indicate pitch.</p>
+            <div class="project-dialog-grid">
+              <div class="project-gallery">
+                <figure>
+                  <img src="images/projects/guitar-tuner-circuit.jpg" alt="Guitar tuner circuit">
+                  <figcaption>Circuit build</figcaption>
+                </figure>
+                <figure>
+                  <img src="images/projects/guitar-tuner-02.jpg" alt="Additional guitar tuner project photo">
+                  <figcaption>Additional project image</figcaption>
+                </figure>
+                <figure>
+                  <video controls preload="metadata" aria-label="Guitar tuner demonstration">
+                    <source src="videos/projects/guitar-tuner-demo.mp4" type="video/mp4">
+                    Your browser does not support embedded video.
+                  </video>
+                  <figcaption>Tuning demonstration</figcaption>
+                </figure>
+              </div>
+              <aside class="project-findings">
+                <h3>Design notes</h3>
+                <ul>
+                  <li>Processes voltage harmonics from string vibration.</li>
+                  <li>Uses a series of Sallen–Key band-pass filters and op-amps.</li>
+                  <li>LEDs indicate whether a note is in tune, sharp, or flat.</li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <section class="contact" id="connect">
+      <div class="container">
+        <h2>Let’s connect.</h2>
+        <p>Get in touch about embedded systems, robotics, or audio/video.</p>
+        <div class="hero-actions contact-actions">
+          <a class="primary-button" href="mailto:sawyer.lh20@gmail.com">Email me</a>
+          <a class="secondary-button" href="https://linkedin.com/in/sawyerh20" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© <span id="year"></span> Sawyer Hazard</span>
+      <span>Electrical Engineering · University of Detroit Mercy</span>
+    </div>
+  </footer>
+
+  <section class="compact-layout" id="compact-view" aria-label="Compact portfolio view">
+    <aside class="compact-sidebar">
+      <h1>Sawyer Hazard</h1>
+      <img class="compact-portrait" src="images/SawyerHazard.jpg" alt="Portrait of Sawyer Hazard">
+      <nav class="compact-contact" aria-label="Contact links">
+        <a href="mailto:sawyer.lh20@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/sawyerh20" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/sawyerlh20" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="files/Sawyer Hazard.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+      </nav>
+    </aside>
+
+    <div class="compact-content">
+      <section class="compact-section">
+        <h2>About</h2>
+        <p>UDM, BEE ’28. Experienced in data science, embedded &amp; control systems, interested in audio/video, consumer electronics and neural networks. Eager to learn new dynamic modeling tactics and apply them to industry.</p>
+      </section>
+
+      <section class="compact-section">
+        <h2>Education</h2>
+        <p>University of Detroit Mercy · Electrical Engineering · GPA 3.91</p>
+      </section>
+
+      <section class="compact-section">
+        <h2>Experience</h2>
+        <ul class="compact-list">
+          <li><strong>Application Engineering Intern</strong> · FANUC America · May–Aug 2026</li>
+          <li><strong>Project Engineering Intern</strong> · AJM Packaging · May–Aug 2025</li>
+        </ul>
+      </section>
+
+      <section class="compact-section">
+        <h2>Projects</h2>
+        <ul class="compact-project-list">
+          <li><button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tiva">Tiva C Microcontroller Photobooth (Serial UART, I2C, SPI)</button></li>
+          <li><button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tape-measure">Digital Tape Measure in System Verilog (Modular Design)</button></li>
+          <li><button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-robots">Autonomous Robots (Arduino, PixyCam)</button></li>
+          <li><button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-machine-analysis">Machine Analysis Webpage (Python, Isolation Forest)</button></li>
+          <li><button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-crx30">CRX-30 Inverted Racking Cell (FANUC)</button></li>
+          <li><button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-ai-inspection">AI Engine Inspection Cell</button></li>
+          <li><button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-roboguide-vr">ROBOGUIDE VR Cell</button></li>
+          <li><button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-guitar-tuner">DIY Electronic Guitar Tuner (Simulink)</button></li>
+        </ul>
+      </section>
+
+      <section class="compact-section">
+        <h2>Skills</h2>
+        <ul class="compact-list">
+          <li><strong>Programming:</strong> Embedded C, C++, Python, SystemVerilog, Ladder Logic, SQL</li>
+          <li><strong>Systems:</strong> Electronics, microcontrollers, signal processing, PLCs</li>
+          <li><strong>Tools:</strong> MATLAB, Excel, KiCad, SolidWorks, FANUC ROBOGUIDE, Studio 5000</li>
+          <li><strong>Lab &amp; analysis:</strong> Oscilloscope, DMM, machine learning</li>
+        </ul>
+      </section>
+
+      <section class="compact-section">
+        <h2>Leadership</h2>
+        <ul class="compact-list">
+          <li>SHPE UDM Treasurer · May 2025–Present</li>
+          <li>UDM Engineering Ambassador &amp; Mentor · Oct 2024–Present</li>
+          <li>IEEE Eta Kappa Nu and Tau Beta Pi member · Dean’s List</li>
+        </ul>
+      </section>
+
+      <section class="compact-section">
+        <h2>Connect</h2>
+        <p><a href="mailto:sawyer.lh20@gmail.com">Email</a> · <a href="https://linkedin.com/in/sawyerh20" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/sawyerlh20" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </section>
+    </div>
+  </section>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="static.js"></script>
+</body>
+</html>
