@@ -5,13 +5,18 @@ const backToTopButton = document.querySelector(".back-to-top");
 const viewToggleButton = document.querySelector(".view-toggle");
 const signalCanvas = document.querySelector(".signal-canvas");
 const signalContext = signalCanvas.getContext("2d");
+const heroSection = document.querySelector(".hero");
 const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 const revealTargets = document.querySelectorAll(
   "#top .section-heading, #top .about-block, #top .experience-item, #top .project-card, #top .contact .container"
 );
 const motionCards = document.querySelectorAll(".about-block, .project-card");
 let revealObserver = null;
+let heroVisibilityObserver = null;
+let heroIsVisible = false;
 let signalAnimationFrame = null;
+let lastSignalFrameTime = 0;
+const signalFrameInterval = 1000 / 30;
 
 document.querySelectorAll(".project-dialog").forEach((dialog) => {
   document.body.append(dialog);
@@ -89,17 +94,24 @@ function drawSignal(timestamp) {
   if (
     document.body.classList.contains("compact-view") ||
     reducedMotionQuery.matches ||
+    !heroIsVisible ||
     document.hidden
   ) {
     return;
   }
+
+  if (timestamp - lastSignalFrameTime < signalFrameInterval) {
+    signalAnimationFrame = window.requestAnimationFrame(drawSignal);
+    return;
+  }
+  lastSignalFrameTime = timestamp;
 
   const bounds = signalCanvas.getBoundingClientRect();
   if (!bounds.width || !bounds.height) {
     return;
   }
 
-  const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+  const pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
   const canvasWidth = Math.round(bounds.width * pixelRatio);
   const canvasHeight = Math.round(bounds.height * pixelRatio);
   if (signalCanvas.width !== canvasWidth || signalCanvas.height !== canvasHeight) {
@@ -131,7 +143,7 @@ function drawSignal(timestamp) {
     const amplitude = 20 + index * 7;
     const frequency = 0.012 + index * 0.003;
     signalContext.beginPath();
-    for (let x = 0; x <= width; x += 3) {
+    for (let x = 0; x <= width; x += 5) {
       const envelope = 0.7 + 0.3 * Math.sin(x * 0.003 + time * 0.45);
       const y =
         center +
@@ -162,7 +174,8 @@ function drawSignal(timestamp) {
 }
 
 function startSignalAnimation() {
-  if (signalContext && signalAnimationFrame === null && !document.hidden) {
+  if (signalContext && heroIsVisible && signalAnimationFrame === null && !document.hidden) {
+    lastSignalFrameTime = 0;
     signalAnimationFrame = window.requestAnimationFrame(drawSignal);
   }
 }
@@ -192,7 +205,7 @@ function setupScrollReveals() {
 
   revealTargets.forEach((element, index) => {
     if (!element.classList.contains("is-revealed")) {
-      element.style.setProperty("--reveal-delay", `${(index % 4) * 75}ms`);
+      element.style.setProperty("--reveal-delay", `${(index % 4) * 35}ms`);
       element.classList.add("reveal-on-scroll");
       revealObserver.observe(element);
     }
@@ -209,12 +222,34 @@ function updatePortfolioMotion() {
     if (revealObserver) {
       revealObserver.disconnect();
     }
+    if (heroVisibilityObserver) {
+      heroVisibilityObserver.disconnect();
+    }
+    heroIsVisible = false;
+    document.body.classList.remove("hero-in-view");
     motionCards.forEach(resetCardMotion);
     return;
   }
 
   setupScrollReveals();
-  startSignalAnimation();
+  if ("IntersectionObserver" in window) {
+    if (!heroVisibilityObserver) {
+      heroVisibilityObserver = new IntersectionObserver(([entry]) => {
+        heroIsVisible = entry.isIntersecting;
+        document.body.classList.toggle("hero-in-view", heroIsVisible);
+        if (heroIsVisible) {
+          startSignalAnimation();
+        } else {
+          stopSignalAnimation();
+        }
+      }, { rootMargin: "120px 0px" });
+    }
+    heroVisibilityObserver.observe(heroSection);
+  } else {
+    heroIsVisible = true;
+    document.body.classList.add("hero-in-view");
+    startSignalAnimation();
+  }
 }
 
 updatePortfolioMotion();
