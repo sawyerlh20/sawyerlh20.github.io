@@ -375,8 +375,8 @@
       border: 1px solid var(--line);
       border-radius: 3px;
       background: #edf1f3;
-      object-fit: cover;
-      transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1), filter 650ms ease;
+      object-fit: contain;
+      transition: filter 650ms ease;
     }
 
     .project-card:hover {
@@ -439,7 +439,6 @@
     body.portfolio-motion .project-card:hover .project-image,
     body.portfolio-motion .project-card:focus-within .project-image {
       filter: saturate(1.18) contrast(1.04);
-      transform: scale(1.06);
     }
 
     body.portfolio-motion .project-card:hover .project-number,
@@ -745,7 +744,7 @@
       border: 1px solid var(--line);
       border-radius: 5px;
       background: #e8eef2;
-      object-fit: cover;
+      object-fit: contain;
     }
 
     .project-gallery figcaption {
