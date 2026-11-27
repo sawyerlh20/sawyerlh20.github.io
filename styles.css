@@ -792,8 +792,22 @@
       font-size: 1.28rem;
     }
 
-    .experience-company {
+    .experience-company-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
       margin-top: 8px;
+    }
+
+    .experience-logo {
+      display: block;
+      width: 100px;
+      height: 56px;
+      flex: 0 0 auto;
+      object-fit: contain;
+    }
+
+    .experience-company {
       color: var(--muted);
     }
 

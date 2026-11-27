@@ -99,7 +99,10 @@
             <div class="experience-role">
               <span class="experience-date">May 2026 – Aug 2026</span>
               <h3>Application Engineering Intern</h3>
-              <p class="experience-company">FANUC America Corporation <span>· Rochester Hills, MI</span></p>
+              <div class="experience-company-row">
+                <img class="experience-logo" src="images/FANUCLogo.png" alt="FANUC logo">
+                <p class="experience-company">FANUC America Corporation <span>· Rochester Hills, MI</span></p>
+              </div>
             </div>
             <ul class="experience-details">
               <li>Designed, built, and programmed robotic demonstrations for IMTS 2026, including AI Engine Inspection, ROBOGUIDE Virtual Reality, and CRX-30 inverted racking; integrated robot simulation, electrical circuitry, pneumatics, and vision programming. All demonstrations ran successfully throughout the six-day event and passed executive review.</li>
@@ -111,7 +114,10 @@
             <div class="experience-role">
               <span class="experience-date">May 2025 – Aug 2025</span>
               <h3>Project Engineering Intern</h3>
-              <p class="experience-company">AJM Packaging Corporation <span>· Detroit, MI</span></p>
+              <div class="experience-company-row">
+                <img class="experience-logo" src="images/AJMLogo.png" alt="AJM Packaging logo">
+                <p class="experience-company">AJM Packaging Corporation <span>· Detroit, MI</span></p>
+              </div>
             </div>
             <ul class="experience-details">
               <li>Developed Django backend APIs and web interfaces for a manufacturing analytics platform covering 176 machines; built pandas-based data-cleaning pipelines and applied individual Isolation Forest models and statistical methods to identify underperforming equipment nationwide.</li>
@@ -134,7 +140,7 @@
             <span class="project-number">01</span>
             <h3>Tiva C Microcontroller Photobooth</h3>
             <p class="project-date">In progress</p>
-            <p>TM4C123 photobooth with thermal printer and serial camera interface.</p>
+            <p>TM4C123 photobooth with thermal printer and serial camera & display interface.</p>
             <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tiva">Explore project</button>
           </article>
           <article class="project-card">
@@ -142,7 +148,7 @@
             <span class="project-number">02</span>
             <h3>Digital Tape Measure</h3>
             <p class="project-date">April 2026</p>
-            <p>SystemVerilog tape measure using Garmin LiDAR, Cmod A7 FPGA, H-bridge, and stepper motor.</p>
+            <p>SystemVerilog tape measure using Garmin LiDAR, Cmod A7 FPGA, H-bridge, and stepper motor along with display gauge.</p>
             <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tape-measure">Explore project</button>
           </article>
           <article class="project-card">
@@ -150,7 +156,7 @@
             <span class="project-number">03</span>
             <h3>Autonomous Robots</h3>
             <p class="project-date">December 2024 &amp; November 2025</p>
-            <p>Two autonomous robots for object tracking and obstacle avoidance.</p>
+            <p>Two autonomous robots for subsumption-based object tracking and obstacle avoidance with iR sensors & PixyCam.</p>
             <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-robots">Explore project</button>
           </article>
           <article class="project-card">
@@ -166,7 +172,7 @@
             <span class="project-number">05</span>
             <h3>CRX-30 Inverted Racking Cell</h3>
             <p class="project-date">IMTS 2026</p>
-            <p>Robotics demonstration built for inverted racking.</p>
+            <p>An inverted rail FANUC demo for picking and placing car struts into an AMR rack.</p>
             <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-crx30">Explore project</button>
           </article>
           <article class="project-card">
@@ -174,7 +180,7 @@
             <span class="project-number">06</span>
             <h3>AI Engine Inspection Cell</h3>
             <p class="project-date">IMTS 2026</p>
-            <p>Robotic inspection demonstration integrating vision programming.</p>
+            <p>Robotic inspection demonstration integrating FANUC's AI inspection vision process.</p>
             <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-ai-inspection">Explore project</button>
           </article>
           <article class="project-card">
@@ -199,15 +205,15 @@
             <button class="dialog-close" type="button" aria-label="Close project details">×</button>
             <p class="project-date">In progress · Embedded C</p>
             <h2 id="project-tiva-title">Tiva C Photobooth</h2>
-            <p class="dialog-summary">A TM4C123 photobooth combining a thermal printer, serial camera communication, GPIO, and interrupts.</p>
+            <p class="dialog-summary">A TM4C123 photobooth combining a thermal printer (UART), camera communication (uDMA & I2C) and SPI for display.</p>
             <div class="project-dialog-grid">
               <div class="project-gallery">
                 <figure>
-                  <img src="images/projects/tiva-c-photobooth-01.jpg" alt="Tiva C photobooth prototype">
+                  <img src="images/InProgress.jpg" alt="Tiva C photobooth prototype">
                   <figcaption>Photobooth prototype</figcaption>
                 </figure>
                 <figure>
-                  <img src="images/projects/tiva-c-photobooth-02.jpg" alt="Additional Tiva C photobooth project photo">
+                  <img src="images/InProgress.jpg" alt="Additional Tiva C photobooth project photo">
                   <figcaption>Additional project image</figcaption>
                 </figure>
                 <figure>
@@ -235,7 +241,7 @@
             <button class="dialog-close" type="button" aria-label="Close project details">×</button>
             <p class="project-date">April 2026 · SystemVerilog</p>
             <h2 id="project-tape-title">Digital Tape Measure</h2>
-            <p class="dialog-summary">A Garmin LiDAR sensor and Cmod A7 FPGA drive a stepper-motor gauge through an H-bridge.</p>
+            <p class="dialog-summary">A Garmin LiDAR sensor and Cmod A7 FPGA drive a stepper-motor gauge through an H-bridge using distance to step mapping.</p>
             <div class="project-dialog-grid">
               <div class="project-gallery">
                 <figure>
@@ -244,25 +250,25 @@
                 </figure>
                 <figure>
                  <video controls preload="metadata" aria-label="PixyCam autonomous robot demonstration">
-                   <source src="files/PixyDemo.mp4" type="video/mp4">
+                   <source src="files/TapeMeasureTest.mp4" type="video/mp4">
                     Your browser does not support embedded video.
                   </video>
-                 <figcaption>PixyCam object tracking demo</figcaption>
+                 <figcaption>Testing of SystemVerilog</figcaption>
                 </figure>
                 <figure>
                   <video controls preload="metadata" aria-label="Digital tape measure demonstration">
                     <source src="files/TapeMeasure.MOV" type="video/mp4">
                     Your browser does not support embedded video.
                   </video>
-                  <figcaption>Distance-to-motion demo</figcaption>
+                  <figcaption>Video of prototype</figcaption>
                 </figure>
               </div>
               <aside class="project-findings">
                 <h3>Findings &amp; notes</h3>
                 <ul>
-                  <li>LiDAR distance is mapped to stepper movement.</li>
-                  <li>PWM measurement, phase sequencing, and debounce logic are modular.</li>
-                  <li>Add measurements and test observations here.</li>
+                  <li>LiDAR distance (in PWM length) is mapped to stepper movement and phased.</li>
+                  <li>PWM measurement, phase sequencing (for stepper coil control), and debounce logic are modular.</li>
+                  <li>A max measurement range of 30ft was achieved, and finite state machine for the top module was found to optimize debugging.</li>
                 </ul>
               </aside>
             </div>
@@ -274,7 +280,7 @@
             <button class="dialog-close" type="button" aria-label="Close project details">×</button>
             <p class="project-date">December 2024 &amp; November 2025 · Robotics</p>
             <h2 id="project-robots-title">Autonomous Robots</h2>
-            <p class="dialog-summary">Two student robots built for object tracking and obstacle avoidance.</p>
+            <p class="dialog-summary">Two student robots built for object tracking and obstacle avoidance with IR sensors and PixyCam.</p>
             <div class="project-dialog-grid">
               <div class="project-gallery">
                 <figure>
@@ -286,25 +292,22 @@
                 </figure>
                 <figure>
                   <video controls preload="metadata" aria-label="Autonomous robot demonstration">
-                    <source src="files/TapeMeasureTest.mp4" type="video/mp4">
+                    <source src="files/PixyDemo.mp4" type="video/mp4">
                     Your browser does not support embedded video.
                   </video>
-                  <figcaption>Testing of SystemVerilog tape measure</figcaption>
+                  <figcaption>Testing of PixyCam integration</figcaption>
                 </figure>
                 <figure>
-                  <video controls preload="metadata" aria-label="Autonomous robot demonstration">
-                    <source src="files/Robot.mp4" type="video/mp4">
-                    Your browser does not support embedded video.
-                  </video>
-                  <figcaption>Robot demo</figcaption>
+                  <img src="images/OpAmpSetup.jpg" alt="Machine analysis dashboard">
+                  <figcaption>Differential amplifier circuitry for PixyCam</figcaption>
                 </figure>
               </div>
               <aside class="project-findings">
                 <h3>Findings &amp; notes</h3>
                 <ul>
-                  <li>Subsumption architecture layers object tracking and obstacle avoidance.</li>
-                  <li>PixyCam, IR distance and color sensors, and analog op-amp circuits provide inputs.</li>
-                  <li>Add test results or behavior comparisons here.</li>
+                  <li>The first robot lane follows using a color sensor and map function, and IR sensors to avoid obstacles.</li>
+                  <li>The second larger subsumption-based robot uses a PixyCam, IR distance sensors, and analog op-amp circuits scale inputs to arduino.</li>
+                  <li>The x range of the PixyCam was found to be effective for object detection, however lighting conditions need to be controlled.</li>
                 </ul>
               </aside>
             </div>
@@ -316,16 +319,16 @@
             <button class="dialog-close" type="button" aria-label="Close project details">×</button>
             <p class="project-date">May–Aug 2025 · Django · Python</p>
             <h2 id="project-machine-analysis-title">Machine Analysis Webpage</h2>
-            <p class="dialog-summary">Manufacturing analytics platform built to identify underperforming equipment across 176 machines.</p>
+            <p class="dialog-summary">Manufacturing analytics platform built to identify underperforming equipment across 176 machines through visualization of SQL data.</p>
             <div class="project-dialog-grid">
               <div class="project-gallery">
                 <figure>
                   <img src="images/SHAP.jpg" alt="Machine analysis dashboard">
-                  <figcaption>Analytics dashboard</figcaption>
+                  <figcaption>SHAP Chart Example</figcaption>
                 </figure>
                 <figure>
                   <img src="images/Anomaly.jpg" alt="Additional machine analysis project image">
-                  <figcaption>Additional project image</figcaption>
+                  <figcaption>Anomaly Detection Example</figcaption>
                 </figure>
                 <figure>
                   <video controls preload="metadata" aria-label="Machine analysis webpage walkthrough">
@@ -338,9 +341,9 @@
               <aside class="project-findings">
                 <h3>Findings &amp; notes</h3>
                 <ul>
-                  <li>Analyzed performance data for 176 machines.</li>
-                  <li>Used pandas cleaning pipelines, individual Isolation Forest models, and statistical methods.</li>
-                  <li>Add a dashboard screenshot and example findings.</li>
+                  <li>Analyzed performance data for 176 machines on a web server available to plant managers and engineers.</li>
+                  <li>Used pandas cleaning pipelines, individual Isolation Forest models (machine learning), and statistical methods.</li>
+                  <li>Helpful insights were gained regarding equipment performance and maintenance scheduling, and to they helped to make more informed manufacturingdecisions.</li>
                 </ul>
               </aside>
             </div>
@@ -361,7 +364,7 @@
                 </figure>
                 <figure>
                   <img src="images/SawyerInverted.jpg" alt="CRX-30 inverted racking cell">
-                  <figcaption>Additional project image</figcaption>
+                  <figcaption>IMTS 2026 </figcaption>
                 </figure>
                 <figure>
                   <video controls preload="metadata" aria-label="CRX-30 inverted racking demonstration">
@@ -374,9 +377,9 @@
               <aside class="project-findings">
                 <h3>Findings &amp; notes</h3>
                 <ul>
-                  <li>Part of the IMTS 2026 robotics demonstrations.</li>
+                  <li>The mag EOT incorporated a dual solenoid setup for activating the mags along with proximity switch input.</li>
                   <li>Demonstrations ran throughout the six-day event and passed executive review.</li>
-                  <li>Add cell photos, cycle details, and observations.</li>
+                  <li>I learned much about pneumatics and driving voltage and current for solenoids.</li>
                 </ul>
               </aside>
             </div>
@@ -412,7 +415,7 @@
                 <ul>
                   <li>Built for the IMTS 2026 six-day event.</li>
                   <li>Integrated vision programming with the robot demonstration.</li>
-                  <li>Add inspection examples and test observations.</li>
+                  <li>I designed the CAD for the engine along with the circuitry for the robot to start and stop each engine, and programmed vision.</li>
                 </ul>
               </aside>
             </div>
@@ -432,21 +435,21 @@
                     <source src="files/VROverview (1).mp4" type="video/mp4">
                     Your browser does not support embedded video.
                   </video>
-                  <figcaption>VR demo</figcaption>
+                  <figcaption>3D recording view</figcaption>
                 </figure>
                 <figure>
                   <video controls preload="metadata" aria-label="ROBOGUIDE virtual reality demonstration">
                     <source src="files/ConnectorVR.mp4" type="video/mp4">
                     Your browser does not support embedded video.
                   </video>
-                  <figcaption>VR demo</figcaption>
+                  <figcaption>VR of physical AI cells</figcaption>
                 </figure>
                 <figure>
                   <video controls preload="metadata" aria-label="ROBOGUIDE virtual reality demonstration">
                     <source src="files/WeldingVR.mp4" type="video/mp4">
                     Your browser does not support embedded video.
                   </video>
-                  <figcaption>VR demo</figcaption>
+                  <figcaption>VR of welding robots</figcaption>
                 </figure>
               </div>
               <aside class="project-findings">
@@ -454,7 +457,7 @@
                 <ul>
                   <li>Designed and programmed as an IMTS 2026 demonstration.</li>
                   <li>Demonstrations ran throughout the six-day event and passed executive review.</li>
-                  <li>Add a simulation screenshot and visitor/demo notes.</li>
+                  <li>Much patience with this one.</li>
                 </ul>
               </aside>
             </div>
@@ -469,11 +472,11 @@
             <div class="project-dialog-grid">
               <div class="project-gallery">
                 <figure>
-                  <img src="images/projects/guitar-tuner-circuit.jpg" alt="Guitar tuner circuit">
+                  <img src="images/InProgress.jpg" alt="Guitar tuner circuit">
                   <figcaption>Circuit build</figcaption>
                 </figure>
                 <figure>
-                  <img src="images/projects/guitar-tuner-02.jpg" alt="Additional guitar tuner project photo">
+                  <img src="images/InProgress.jpg" alt="Additional guitar tuner project photo">
                   <figcaption>Additional project image</figcaption>
                 </figure>
                 <figure>
@@ -501,7 +504,7 @@
     <section class="contact" id="connect">
       <div class="container">
         <h2>Let’s connect.</h2>
-        <p>Get in touch about embedded systems, robotics, or audio/video.</p>
+        <p>Get in touch about embedded systems, controls, or audio/video.</p>
         <div class="hero-actions contact-actions">
           <a class="primary-button" href="mailto:sawyer.lh20@gmail.com">Email me</a>
           <a class="secondary-button" href="https://linkedin.com/in/sawyerh20" target="_blank" rel="noopener noreferrer">LinkedIn</a>
