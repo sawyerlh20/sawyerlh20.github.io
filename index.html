@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Document metadata and global stylesheet -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,8 @@
   <title>Sawyer Hazard</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="compact-view">
+<body>
+  <!-- Primary navigation and mobile menu -->
   <header class="nav-wrap">
     <nav class="container" aria-label="Main navigation">
       <a class="logo" href="#top">Sawyer Hazard<span>.</span></a>
@@ -23,9 +25,12 @@
     </nav>
   </header>
 
-  <button class="view-toggle" type="button" aria-controls="compact-view" aria-pressed="true">Full portfolio</button>
+  <!-- Switches between the full portfolio and the compact resume view -->
+  <button class="view-toggle" type="button" aria-controls="compact-view" aria-pressed="false">Compact view</button>
 
+  <!-- Full portfolio: main content and project dialogs -->
   <main id="top">
+    <!-- Introduction, animated signal canvas, portrait, and primary calls to action -->
     <section class="hero" id="home">
       <canvas class="signal-canvas" aria-hidden="true"></canvas>
       <div class="container hero-grid">
@@ -49,6 +54,7 @@
       </div>
     </section>
 
+    <!-- Education, skills, leadership, and future goals -->
     <section class="about" id="about">
       <div class="container">
         <div class="section-heading">
@@ -88,6 +94,7 @@
       </div>
     </section>
 
+    <!-- Work history -->
     <section id="experience">
       <div class="container">
         <div class="section-heading">
@@ -128,6 +135,7 @@
       </div>
     </section>
 
+    <!-- Project cards and the dialogs opened from those cards -->
     <section id="projects">
       <div class="container">
         <div class="section-heading">
@@ -200,6 +208,7 @@
           </article>
         </div>
 
+        <!-- Each dialog contains project media and findings or design notes -->
         <dialog class="project-dialog" id="project-tiva" aria-labelledby="project-tiva-title">
           <div class="project-dialog-content">
             <button class="dialog-close" type="button" aria-label="Close project details">×</button>
@@ -230,6 +239,7 @@
                   <li>In progress.</li>
                   <li>Integration focus: serial camera communication and thermal printing.</li>
                   <li>Add test results and lessons learned as the build develops.</li>
+                  <a class="secondary-button" href="https://github.com/sawyerlh20/NewPhotobooth/tree/main/photobooth/photobooth" target="_blank" rel="noopener noreferrer">Repository</a>
                 </ul>
               </aside>
             </div>
@@ -269,6 +279,7 @@
                   <li>LiDAR distance (in PWM length) is mapped to stepper movement and phased.</li>
                   <li>PWM measurement, phase sequencing (for stepper coil control), and debounce logic are modular.</li>
                   <li>A max measurement range of 30ft was achieved, and finite state machine for the top module was found to optimize debugging.</li>
+                  <a class="secondary-button" href="https://github.com/sawyerlh20/TapeMeasure/tree/main/DigitalTapeMeasure" target="_blank" rel="noopener noreferrer">Repository</a>
                 </ul>
               </aside>
             </div>
@@ -501,6 +512,7 @@
       </div>
     </section>
 
+    <!-- Contact links -->
     <section class="contact" id="connect">
       <div class="container">
         <h2>Let’s connect.</h2>
@@ -513,6 +525,7 @@
     </section>
   </main>
 
+  <!-- Copyright and site affiliation -->
   <footer>
     <div class="container">
       <span>© <span id="year"></span> Sawyer Hazard</span>
@@ -520,6 +533,7 @@
     </div>
   </footer>
 
+  <!-- Alternate compact/resume layout -->
   <section class="compact-layout" id="compact-view" aria-label="Compact portfolio view">
     <aside class="compact-sidebar">
       <h1>Sawyer Hazard</h1>
@@ -591,6 +605,7 @@
     </div>
   </section>
 
+  <!-- Floating back-to-top control and page behavior -->
   <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
   <script src="static.js"></script>
 </body>

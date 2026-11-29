@@ -1,3 +1,4 @@
+// Element references and shared state used by the page interactions.
 const menuButton = document.querySelector(".menu-button");
 const navLinks = document.querySelector(".nav-links");
 const themeButton = document.querySelector(".theme-button");
@@ -18,10 +19,12 @@ let signalAnimationFrame = null;
 let lastSignalFrameTime = 0;
 const signalFrameInterval = 1000 / 30;
 
+// Move project dialogs directly under the body so overlays cover the page reliably.
 document.querySelectorAll(".project-dialog").forEach((dialog) => {
   document.body.append(dialog);
 });
 
+// Mobile navigation: open/close the menu and reset it after a link is selected.
 menuButton.addEventListener("click", () => {
   const isOpen = navLinks.classList.toggle("open");
   menuButton.setAttribute("aria-expanded", String(isOpen));
@@ -36,6 +39,7 @@ navLinks.querySelectorAll("a").forEach((link) => {
   });
 });
 
+// Project dialogs: open the matching dialog from each card or compact-view button.
 document.querySelectorAll(".project-button").forEach((button) => {
   const dialog = document.getElementById(button.getAttribute("aria-controls"));
 
@@ -44,6 +48,7 @@ document.querySelectorAll(".project-button").forEach((button) => {
   });
 });
 
+// Close dialogs through their button or by clicking the backdrop.
 document.querySelectorAll(".project-dialog").forEach((dialog) => {
   dialog.querySelector(".dialog-close").addEventListener("click", () => {
     dialog.close();
@@ -56,6 +61,7 @@ document.querySelectorAll(".project-dialog").forEach((dialog) => {
   });
 });
 
+// Reset a card's 3D tilt and highlight before/after pointer interaction.
 function resetCardMotion(card) {
   card.classList.remove("is-tilting");
   card.style.removeProperty("--tilt-x");
@@ -64,6 +70,7 @@ function resetCardMotion(card) {
   card.style.removeProperty("--glow-y");
 }
 
+// Pointer-driven tilt and glow effects for cards in the full portfolio view.
 motionCards.forEach((card) => {
   card.addEventListener("pointermove", (event) => {
     if (
@@ -88,6 +95,7 @@ motionCards.forEach((card) => {
   card.addEventListener("pointerleave", () => resetCardMotion(card));
 });
 
+// Draw the animated signal traces and moving scan line in the hero canvas.
 function drawSignal(timestamp) {
   signalAnimationFrame = null;
 
@@ -173,6 +181,7 @@ function drawSignal(timestamp) {
   signalAnimationFrame = window.requestAnimationFrame(drawSignal);
 }
 
+// Start/stop canvas work to avoid unnecessary animation while hidden or off-screen.
 function startSignalAnimation() {
   if (signalContext && heroIsVisible && signalAnimationFrame === null && !document.hidden) {
     lastSignalFrameTime = 0;
@@ -187,6 +196,7 @@ function stopSignalAnimation() {
   }
 }
 
+// Reveal page sections as they enter the viewport, respecting reduced-motion settings.
 function setupScrollReveals() {
   if (!("IntersectionObserver" in window) || reducedMotionQuery.matches) {
     return;
@@ -212,6 +222,7 @@ function setupScrollReveals() {
   });
 }
 
+// Coordinate visual motion with the active view and reduced-motion preference.
 function updatePortfolioMotion() {
   const fullViewActive = !document.body.classList.contains("compact-view");
   const motionActive = fullViewActive && !reducedMotionQuery.matches;
@@ -254,6 +265,7 @@ function updatePortfolioMotion() {
 
 updatePortfolioMotion();
 
+// React to OS-level reduced-motion changes.
 if (typeof reducedMotionQuery.addEventListener === "function") {
   reducedMotionQuery.addEventListener("change", updatePortfolioMotion);
 } else {
@@ -268,6 +280,7 @@ document.addEventListener("visibilitychange", () => {
   }
 });
 
+// Theme persistence and toggle.
 function setTheme(theme) {
   const isDark = theme === "dark";
   document.body.classList.toggle("dark-theme", isDark);
@@ -286,6 +299,7 @@ themeButton.addEventListener("click", () => {
   setTheme(nextTheme);
 });
 
+// Show the back-to-top button after scrolling and return smoothly to the top.
 window.addEventListener("scroll", () => {
   backToTopButton.classList.toggle("visible", window.scrollY > 500);
 });
@@ -294,6 +308,7 @@ backToTopButton.addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
+// Switch between full and compact layouts, then reset the scroll position.
 viewToggleButton.addEventListener("click", () => {
   const isCompactView = document.body.classList.toggle("compact-view");
   viewToggleButton.setAttribute("aria-pressed", String(isCompactView));
@@ -302,4 +317,5 @@ viewToggleButton.addEventListener("click", () => {
   window.scrollTo(0, 0);
 });
 
+// Keep the footer copyright year current.
 document.querySelector("#year").textContent = new Date().getFullYear();

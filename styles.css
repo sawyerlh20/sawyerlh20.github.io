@@ -1,4 +1,5 @@
-    :root {
+/* Theme variables and document-wide defaults */
+:root {
       --navy: #1c2d3d;
       --blue: #496d87;
       --blue-dark: #34566f;
@@ -50,7 +51,8 @@
       outline-offset: 4px;
     }
 
-    .container {
+/* Shared layout and fixed navigation */
+.container {
       width: min(1120px, calc(100% - 40px));
       margin-inline: auto;
     }
@@ -143,7 +145,8 @@
       background: rgba(111, 150, 174, 0.14);
     }
 
-    .hero {
+/* Hero introduction and animated signal canvas */
+.hero {
       position: relative;
       isolation: isolate;
       overflow: hidden;
@@ -328,7 +331,8 @@
       scroll-margin-top: 72px;
     }
 
-    .section-heading {
+/* Reusable section headings and project grid */
+.section-heading {
       display: flex;
       align-items: end;
       justify-content: space-between;
@@ -478,7 +482,8 @@
       font-size: 0.94rem;
     }
 
-    .about {
+/* About, skills, and experience card layouts */
+.about {
       background: #eaf0f3;
       border-top: 1px dashed #c6d3db;
       border-bottom: 1px dashed #c6d3db;
@@ -624,7 +629,8 @@
       justify-content: space-between;
     }
 
-    .menu-button {
+/* Buttons, dialogs, and media galleries */
+.menu-button {
       display: none;
       border: 0;
       background: none;
@@ -774,7 +780,8 @@
       color: var(--text);
     }
 
-    .experience-list {
+/* Experience timeline and project metadata */
+.experience-list {
       border-top: 1px solid var(--line);
     }
 
@@ -836,7 +843,8 @@
       text-transform: uppercase;
     }
 
-    .back-to-top {
+/* Back-to-top control */
+.back-to-top {
       position: fixed;
       right: 24px;
       bottom: 24px;
@@ -924,7 +932,8 @@
       border-color: var(--line);
     }
 
-    @media (max-width: 800px) {
+/* Responsive full-portfolio layout */
+@media (max-width: 800px) {
       .container {
         width: min(100% - 32px, 1120px);
       }
@@ -1023,7 +1032,8 @@
       }
     }
 
-    .view-toggle {
+/* Alternate compact/resume layout */
+.view-toggle {
       position: fixed;
       z-index: 60;
       top: 82px;
@@ -1229,7 +1239,8 @@
       }
     }
 
-    @media (prefers-reduced-motion: reduce) {
+/* Accessibility: disable motion when requested by the operating system */
+@media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
       }
