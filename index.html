@@ -19,8 +19,9 @@
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
         <li><a href="#connect">Connect</a></li>
-        <li><button class="theme-button" type="button" aria-label="Switch to dark theme">Dark</button></li>
+        <li><button class="theme-button" type="button" aria-label="Switch to dark theme"><span class="theme-label">Dark</span><svg class="theme-bulb" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="bulb-rays" d="M12 1v2M4.22 4.22l1.42 1.42M1 12h2m17 0h3m-2.22-7.78-1.42 1.42"/><path class="bulb-glass" d="M9 18h6m-5 3h4m1.09-7a6 6 0 1 0-6.18 0c.54.4.89 1.03.89 1.7V18h4.4v-2.3c0-.67.35-1.3.89-1.7Z"/></svg></button></li>
       </ul>
     </nav>
   </header>
@@ -35,9 +36,9 @@
       <canvas class="signal-canvas" aria-hidden="true"></canvas>
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">Data science · embedded systems · signal processing</div>
+          <div class="eyebrow"><a class="context-link" href="#project-card-machine-analysis">Data science</a> · <a class="context-link" href="#project-card-tiva">embedded systems</a> · <a class="context-link" href="#project-card-guitar-tuner">signal processing</a></div>
           <h1>Sawyer Hazard.<br><em>Electrical Engineering Student.</em></h1>
-          <p class="hero-copy">UDM, BEE ’28. Experienced in data science, embedded & control systems, interested in audio/video, consumer electronics and neural networks.</p>
+          <p class="hero-copy">UDM, Bachelors of Electrical Engineering '28. Experienced in data science, embedded & control systems, interested in audio/video, consumer electronics and neural networks.</p>
           <div class="hero-actions">
             <a class="primary-button" href="#projects">Projects</a>
             <a class="secondary-button" href="#connect">Contact</a>
@@ -54,41 +55,41 @@
       </div>
     </section>
 
-    <!-- Education, skills, leadership, and future goals -->
+    <!-- A visual overview of Sawyer's engineering journey -->
     <section class="about" id="about">
       <div class="container">
         <div class="section-heading">
           <h2>About</h2>
-          <p>Electrical engineering, hands-on projects, and experience.</p>
         </div>
-        <div class="about-content">
-          <article class="about-block">
-            <h3>Education</h3>
-            <h4>University of Detroit Mercy <span>· Detroit, MI</span></h4>
-            <p>B.E.E., expected May 2028 · GPA 3.91</p>
-            <p><strong>Selected coursework:</strong> Microcontrollers, Signals &amp; Systems, Electronic Systems, Digital Logic, Circuits II, and C++.</p>
-          </article>
-          <article class="about-block">
-            <h3>Skills</h3>
-            <div class="skill-groups">
-              <p><strong>Programming &amp; HDL</strong><br>Embedded C, C++, Python, SystemVerilog, Ladder Logic, SQL</p>
-              <p><strong>Electrical &amp; embedded systems</strong><br>Analog and digital electronics, microcontrollers, signal processing, PLCs</p>
-              <p><strong>Engineering software</strong><br>MATLAB, Excel, KiCad, SolidWorks, FANUC ROBOGUIDE, Studio 5000</p>
-              <p><strong>Instrumentation &amp; other</strong><br>Oscilloscope, DMM, machine learning</p>
+        <div class="journey">
+          <article class="journey-row">
+            <div class="journey-copy">
+              <span class="journey-marker">01 · How I started in engineering</span>
+
+              <p>I've always been interested in electronics and STEM, and wanted to understand how much of our tech works. And in my K-12 schooling, I learned how much I enjoy working with others on projects. So I started pursuing an electrical engineering degree at UDM.</p>
             </div>
+            <figure class="journey-image-wrap">
+              <img class="journey-image" src="images/SawyerHazard.jpg" alt="Sawyer Hazard" loading="lazy">
+            </figure>
           </article>
-          <article class="about-block">
-            <h3>Leadership &amp; honors</h3>
-            <ul class="plain-list">
-              <li><strong>Treasurer</strong>, SHPE UDM <span>· May 2025 – Present</span></li>
-              <li><strong>Engineering Ambassador &amp; Mentor</strong>, University of Detroit Mercy <span>· Oct 2024 – Present</span></li>
-              <li>Member, IEEE Eta Kappa Nu and Tau Beta Pi</li>
-              <li>Dean’s List: Fall 2024, Fall 2025, Winter 2025, Winter 2026</li>
-            </ul>
+          <article class="journey-row journey-row-reverse">
+            <div class="journey-copy">
+              <span class="journey-marker">02 · Understanding the theory and practice</span>
+              <p>At UDM, I've learned how interesting (non)linear systems and calc III concepts are and how they represent our world. In my electrical I found it cool how concepts such as phasors, LaPlace, and Fourier apply to <a class="context-link" href="#project-card-guitar-tuner">signal processing</a> and tie into my interest of music production.</p>
+            </div>
+            <figure class="journey-image-wrap">
+              <img class="journey-image" src="images/PaulikRobot.jpg" alt="One of Sawyer's autonomous robot projects" loading="lazy">
+            </figure>
           </article>
-          <article class="about-block outside-block">
-            <h3>Future Goals</h3>
-            <p>I'd like to integrate deep learning, neural networks, Ros 2 as well as nonlinear systems into my projects. </p>
+          <article class="journey-row">
+            <div class="journey-copy">
+              <span class="journey-marker">03 · What I'd like to do next</span>
+
+              <p>During the summer, I've had the pleasure to work in a <a class="context-link" href="#experience-ajm">project engineering facility</a> and apply <a class="context-link" href="#project-card-machine-analysis">data science</a> to assist manufacturing plant managers. And through my experience working in <a class="context-link" href="#project-card-robots">robotics</a>, I've found a particular interest in the research behind how mathematics and control can be model intelligent physical systems.</p>
+            </div>
+            <figure class="journey-image-wrap">
+              <img class="journey-image" src="images/SawyerInverted.jpg" alt="Sawyer working around the CRX-30 inverted racking robot cell" loading="lazy">
+            </figure>
           </article>
         </div>
       </div>
@@ -99,10 +100,10 @@
       <div class="container">
         <div class="section-heading">
           <h2>Experience</h2>
-          <p>Industrial robotics and manufacturing analytics.</p>
+
         </div>
         <div class="experience-list">
-          <article class="experience-item">
+          <article class="experience-item" id="experience-fanuc">
             <div class="experience-role">
               <span class="experience-date">May 2026 – Aug 2026</span>
               <h3>Application Engineering Intern</h3>
@@ -112,12 +113,12 @@
               </div>
             </div>
             <ul class="experience-details">
-              <li>Designed, built, and programmed robotic demonstrations for IMTS 2026, including AI Engine Inspection, ROBOGUIDE Virtual Reality, and CRX-30 inverted racking; integrated robot simulation, electrical circuitry, pneumatics, and vision programming. All demonstrations ran successfully throughout the six-day event and passed executive review.</li>
+              <li>Designed, built, and programmed robotic demonstrations for IMTS 2026, including <a class="context-link" href="#project-card-ai-inspection">AI Engine Inspection</a>, <a class="context-link" href="#project-card-roboguide-vr">ROBOGUIDE Virtual Reality</a>, and <a class="context-link" href="#project-card-crx30">CRX-30 inverted racking</a>; integrated robot simulation, electrical circuitry, pneumatics, and vision programming. All demonstrations ran successfully throughout the six-day event and passed executive review.</li>
               <li>Tested R-50iA controller and iRPickPro conveyor integration with a third-party encoder, as well as CRX force sensing and contouring; produced electrical drawings for mag EOTs and technical documentation for official use.</li>
               <li>Created five technical tutorials on reducer life estimation, ROBOGUIDE virtual reality, and INC moves.</li>
             </ul>
           </article>
-          <article class="experience-item">
+          <article class="experience-item" id="experience-ajm">
             <div class="experience-role">
               <span class="experience-date">May 2025 – Aug 2025</span>
               <h3>Project Engineering Intern</h3>
@@ -127,7 +128,7 @@
               </div>
             </div>
             <ul class="experience-details">
-              <li>Developed Django backend APIs and web interfaces for a manufacturing analytics platform covering 176 machines; built pandas-based data-cleaning pipelines and applied individual Isolation Forest models and statistical methods to identify underperforming equipment nationwide.</li>
+              <li>Developed Django backend APIs and web interfaces for a <a class="context-link" href="#project-card-machine-analysis">manufacturing analytics platform</a> covering 176 machines; built pandas-based data-cleaning pipelines and applied individual Isolation Forest models and statistical methods to identify underperforming equipment nationwide.</li>
               <li>Extracted PLC firmware, voltage-level, and HMI trigger data using Pycomm3 into Excel, reducing PLC code deployment time by approximately 50% and supporting standardized machine-operator procedures.</li>
             </ul>
           </article>
@@ -140,71 +141,71 @@
       <div class="container">
         <div class="section-heading">
           <h2>Projects</h2>
-          <p>Data, embedded, digital logic, sensors, and robotics.</p>
+
         </div>
         <div class="project-grid">
-          <article class="project-card">
+          <article class="project-card" id="project-card-tiva">
             <img class="project-image" src="images/InProgress.jpg" alt="Tiva C microcontroller photobooth project" loading="lazy">
             <span class="project-number">01</span>
             <h3>Tiva C Microcontroller Photobooth</h3>
             <p class="project-date">In progress</p>
             <p>TM4C123 photobooth with thermal printer and serial camera & display interface.</p>
-            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tiva">Explore project</button>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tiva">CLick to Explore project</button>
           </article>
-          <article class="project-card">
+          <article class="project-card" id="project-card-tape-measure">
             <img class="project-image" src="images/TapeMeasure.jpg" alt="Digital tape measure with LiDAR sensor and stepper motor" loading="lazy">
             <span class="project-number">02</span>
             <h3>Digital Tape Measure</h3>
             <p class="project-date">April 2026</p>
             <p>SystemVerilog tape measure using Garmin LiDAR, Cmod A7 FPGA, H-bridge, and stepper motor along with display gauge.</p>
-            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tape-measure">Explore project</button>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-tape-measure">Click to Explore project</button>
           </article>
-          <article class="project-card">
+          <article class="project-card" id="project-card-robots">
             <img class="project-image" src="images/PaulikRobot.jpg" alt="Autonomous robot project" loading="lazy">
             <span class="project-number">03</span>
             <h3>Autonomous Robots</h3>
             <p class="project-date">December 2024 &amp; November 2025</p>
             <p>Two autonomous robots for subsumption-based object tracking and obstacle avoidance with iR sensors & PixyCam.</p>
-            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-robots">Explore project</button>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-robots">Click to Explore project</button>
           </article>
-          <article class="project-card">
+          <article class="project-card" id="project-card-machine-analysis">
             <img class="project-image" src="images/Webpage.jpg" alt="Manufacturing machine analysis webpage" loading="lazy">
             <span class="project-number">04</span>
             <h3>Machine Analysis Webpage</h3>
             <p class="project-date">May–Aug 2025</p>
             <p>Django analytics platform for performance data across 176 machines.</p>
-            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-machine-analysis">Explore project</button>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-machine-analysis">Click to Explore project</button>
           </article>
-          <article class="project-card">
+          <article class="project-card" id="project-card-crx30">
             <img class="project-image" src="images/SawyerInverted.jpg" alt="FANUC CRX-30 inverted racking cell" loading="lazy">
             <span class="project-number">05</span>
             <h3>CRX-30 Inverted Racking Cell</h3>
-            <p class="project-date">IMTS 2026</p>
+            <p class="project-date">IMTS 2026 · <a class="context-link" href="#experience-fanuc">FANUC internship</a></p>
             <p>An inverted rail FANUC demo for picking and placing car struts into an AMR rack.</p>
-            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-crx30">Explore project</button>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-crx30">Click to Explore project</button>
           </article>
-          <article class="project-card">
+          <article class="project-card" id="project-card-ai-inspection">
             <img class="project-image" src="images/SawyerInspection.jpg" alt="AI Engine Inspection robotic demonstration" loading="lazy">
             <span class="project-number">06</span>
             <h3>AI Engine Inspection Cell</h3>
             <p class="project-date">IMTS 2026</p>
             <p>Robotic inspection demonstration integrating FANUC's AI inspection vision process.</p>
-            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-ai-inspection">Explore project</button>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-ai-inspection">Click to Explore project</button>
           </article>
-          <article class="project-card">
+          <article class="project-card" id="project-card-roboguide-vr">
             <img class="project-image" src="images/VROverview.jpg" alt="FANUC ROBOGUIDE virtual reality demonstration" loading="lazy">
             <span class="project-number">07</span>
             <h3>ROBOGUIDE VR Cell</h3>
             <p class="project-date">IMTS 2026</p>
             <p>Virtual reality robot simulation demonstration.</p>
-            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-roboguide-vr">Explore project</button>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-roboguide-vr">Click to Explore project</button>
           </article>
-          <article class="project-card">
+          <article class="project-card" id="project-card-guitar-tuner">
             <img class="project-image" src="images/InProgress.jpg" alt="Guitar tuner circuit and LED indicators" loading="lazy">
             <span class="project-number">08</span>
             <h3>Guitar Tuner</h3>
             <p>Band-pass filters and op-amps analyze string vibration; LEDs indicate in-tune, sharp, or flat.</p>
-            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-guitar-tuner">Explore project</button>
+            <button class="project-button" type="button" aria-haspopup="dialog" aria-controls="project-guitar-tuner">Click to Explore project</button>
           </article>
         </div>
 
@@ -511,7 +512,35 @@
         </dialog>
       </div>
     </section>
-
+    <!-- Achievements and skills -->
+    <section class="about-support-section" id="achievements">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Achievements &amp; Skills</h2>
+        </div>
+        <div class="about-support">
+          <article class="about-support-block">
+            <h3>Achievements</h3>
+            <ul class="plain-list">
+              <li><strong>Treasurer</strong>, SHPE UDM <span>· May 2025 – Present</span></li>
+              <li><strong>Engineering Ambassador &amp; Mentor</strong>, University of Detroit Mercy <span>· Oct 2024 – Present</span></li>
+              <li>Member, IEEE Eta Kappa Nu and Tau Beta Pi</li>
+              <li>Dean's List: Fall 2024, Fall 2025, Winter 2025, Winter 2026</li>
+              <li>B.E.E. student at University of Detroit Mercy <span>· GPA 3.91</span></li>
+            </ul>
+          </article>
+          <article class="about-support-block">
+            <h3>Skills</h3>
+            <div class="about-skill-groups">
+              <p><strong>Programming &amp; HDL</strong><br>Embedded C, C++, Python, SystemVerilog, Ladder Logic, SQL</p>
+              <p><strong>Electrical &amp; embedded systems</strong><br>Analog and digital electronics, microcontrollers, signal processing, PLCs</p>
+              <p><strong>Engineering software</strong><br>MATLAB, Excel, KiCad, SolidWorks, FANUC ROBOGUIDE, Studio 5000</p>
+              <p><strong>Instrumentation &amp; analysis</strong><br>Oscilloscope, DMM, <a class="context-link" href="#project-card-machine-analysis">machine learning</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
     <!-- Contact links -->
     <section class="contact" id="connect">
       <div class="container">
@@ -540,7 +569,7 @@
       <img class="compact-portrait" src="images/SawyerHazard.jpg" alt="Portrait of Sawyer Hazard">
       <nav class="compact-contact" aria-label="Contact links">
         <a href="mailto:sawyer.lh20@gmail.com">Email</a>
-        <a href="https://linkedin.com/in/sawyerh20" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://linkedin.com/in/sawyerhazard" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/sawyerlh20" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="files/Sawyer Hazard.pdf" target="_blank" rel="noopener noreferrer">CV</a>
       </nav>
@@ -602,6 +631,13 @@
 
   <!-- Floating back-to-top control and page behavior -->
   <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <dialog class="image-preview-dialog" id="image-preview" aria-labelledby="image-preview-caption">
+    <div class="image-preview-content">
+      <button class="dialog-close image-preview-close" type="button" aria-label="Close image preview">×</button>
+      <img class="image-preview-image" alt="">
+      <p class="image-preview-caption" id="image-preview-caption"></p>
+    </div>
+  </dialog>
   <script src="static.js"></script>
 </body>
 </html>

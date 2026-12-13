@@ -9,9 +9,11 @@ const signalContext = signalCanvas.getContext("2d");
 const heroSection = document.querySelector(".hero");
 const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 const revealTargets = document.querySelectorAll(
-  "#top .section-heading, #top .about-block, #top .experience-item, #top .project-card, #top .contact .container"
+  "#top .section-heading, #top .journey-row, #top .experience-item, #top .project-card, #top .about-support-block, #top .contact .container"
 );
-const motionCards = document.querySelectorAll(".about-block, .project-card");
+const motionCards = document.querySelectorAll(
+  ".about-block, .journey-image-wrap, .about-support-block, .project-card"
+);
 let revealObserver = null;
 let heroVisibilityObserver = null;
 let heroIsVisible = false;
@@ -48,6 +50,23 @@ document.querySelectorAll(".project-button").forEach((button) => {
   });
 });
 
+// Open the matching project dialog from inline project references.
+document.querySelectorAll('.context-link[href^="#project-card-"]').forEach((link) => {
+  link.setAttribute("aria-haspopup", "dialog");
+  link.addEventListener("click", (event) => {
+    const projectCard = document.getElementById(link.hash.slice(1));
+    const projectButton = projectCard && projectCard.querySelector(".project-button");
+
+    if (!projectButton) {
+      console.error(`Unable to find a project card for ${link.href}`);
+      return;
+    }
+
+    event.preventDefault();
+    projectButton.click();
+  });
+});
+
 // Close dialogs through their button or by clicking the backdrop.
 document.querySelectorAll(".project-dialog").forEach((dialog) => {
   dialog.querySelector(".dialog-close").addEventListener("click", () => {
@@ -59,6 +78,52 @@ document.querySelectorAll(".project-dialog").forEach((dialog) => {
       dialog.close();
     }
   });
+});
+
+// Expand project photos in a separate modal preview.
+const imagePreview = document.querySelector("#image-preview");
+const imagePreviewImage = imagePreview.querySelector(".image-preview-image");
+const imagePreviewCaption = imagePreview.querySelector(".image-preview-caption");
+
+document.querySelectorAll(".project-card .project-image, .project-gallery img").forEach((image) => {
+  const description = image.alt || "Project image";
+  image.tabIndex = 0;
+  image.setAttribute("role", "button");
+  image.setAttribute("aria-haspopup", "dialog");
+  image.setAttribute("aria-controls", "image-preview");
+  image.setAttribute("aria-label", `View larger image: ${description}`);
+
+  const openImagePreview = () => {
+    imagePreviewImage.src = image.currentSrc || image.src;
+    imagePreviewImage.alt = description;
+    imagePreviewCaption.textContent = description;
+    imagePreview.showModal();
+  };
+
+  image.addEventListener("click", openImagePreview);
+  image.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openImagePreview();
+    }
+  });
+});
+
+imagePreview.querySelector(".image-preview-close").addEventListener("click", () => {
+  imagePreview.close();
+});
+
+imagePreview.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    event.preventDefault();
+    imagePreview.close();
+  }
+});
+
+imagePreview.addEventListener("click", (event) => {
+  if (event.target === imagePreview) {
+    imagePreview.close();
+  }
 });
 
 // Reset a card's 3D tilt and highlight before/after pointer interaction.
@@ -284,7 +349,7 @@ document.addEventListener("visibilitychange", () => {
 function setTheme(theme) {
   const isDark = theme === "dark";
   document.body.classList.toggle("dark-theme", isDark);
-  themeButton.textContent = isDark ? "Light" : "Dark";
+  themeButton.querySelector(".theme-label").textContent = isDark ? "Light" : "Dark";
   themeButton.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} theme`);
   localStorage.setItem("theme", theme);
 }
